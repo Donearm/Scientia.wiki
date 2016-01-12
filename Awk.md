@@ -68,4 +68,4 @@ Environment variables can also be accessed with `awk '{print, $0,ENVIRON["x"]}' 
 
 ###Print only fields after the first 2
 
-`
+`awk '{$1=$2=""; print $0}'`
