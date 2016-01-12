@@ -8,4 +8,4 @@
 
 ###Insert an Unicode characters with its hexadecimal code
 
-press together <Ctrl\> and <Shift\> and insert the code, then release both. To insert more than one character at once, use a space between a code and another while still keeping <Ctrl\> and <Shift\> pressed
+press together `<Ctrl\>` and `<Shift\>` and insert the code, then release both. To insert more than one character at once, use a space between a code and another while still keeping `<Ctrl\>` and `<Shift\>` pressed
