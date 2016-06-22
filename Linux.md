@@ -122,3 +122,4 @@ A variegated collection of useful Linux commands, in no particular order
 * `bsdtar xf zipfile` = Extract from a zip archive. It may work also with incomplete/corrupt ones or in general where `unzip` won't.
 * `find . -name "pattern" -ls | awk '{total += $7} END {print total}'` = Print the total size of files matching `pattern`
 * `curl -X POST -d "fname=Mark&lname=Babe" url` = Send a POST request to `url` with given parameters. It's also possible to send a JSON file containing the parameters using `-d @parameters.json` syntax
+* `du -s directory/` = show only the total sum of occupied space on disk of `directory`, and not every single file also
