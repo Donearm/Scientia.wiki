@@ -52,6 +52,7 @@ A brief Git cheatsheet. Only the commands I found more useful (or that I repeate
 * `git clone --depth 1` = Clone only 1 revision in a repo's history. To save space, mostly, or to send a quick patch or if you are only interested in the latest state of the project. A repository thus created can't be cloned, fetched or pushed from or into it.
 * `git show branch-name:filename.js` = Show `filename.js` as it currently is in `branch-name`
 * `git cherry-pick SHA1_HASH..SHA1_HASH` = Apply changes in after the first hash till, including, the second one. To also include changes from first hash use `SHA1_HASH^..SHA1_HASH` format
+* `git remote set-url branch-name url` = Set url of remote `branch-name` to `url`. Adding `--push` also changes the remote url to push to for specified branch
 
 
 ####Cherry picking a range of commits
